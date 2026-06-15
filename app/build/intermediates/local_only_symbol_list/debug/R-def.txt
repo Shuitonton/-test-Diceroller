@@ -1,0 +1,14 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable dice_1
+drawable dice_2
+drawable dice_3
+drawable dice_4
+drawable dice_5
+drawable dice_6
+drawable ic_launcher_foreground
+mipmap ic_launcher
+string app_name
+string roll
+style Theme.DiceRoller

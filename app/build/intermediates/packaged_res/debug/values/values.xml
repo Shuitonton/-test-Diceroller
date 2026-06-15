@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#6750A4</color>
+    <string name="app_name">Dice Roller</string>
+    <string name="roll">Roll</string>
+    <style name="Theme.DiceRoller" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

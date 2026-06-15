@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dice face -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,24 L84,24 Q88,24 88,28 L88,80 Q88,84 84,84 L24,84 Q20,84 20,80 L20,28 Q20,24 24,24 Z"
+        android:strokeColor="#BDBDBD"
+        android:strokeWidth="1.5" />
+    <!-- Dot 1 (center) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M48,48 A6,6 0 1,1 48,60 A6,6 0 1,1 48,48 Z" />
+    <!-- Dot 2 (top-right) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M66,32 A6,6 0 1,1 66,44 A6,6 0 1,1 66,32 Z" />
+    <!-- Dot 3 (bottom-left) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M30,64 A6,6 0 1,1 30,76 A6,6 0 1,1 30,64 Z" />
+</vector>
